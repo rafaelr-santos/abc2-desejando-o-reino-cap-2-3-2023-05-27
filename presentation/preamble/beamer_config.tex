@@ -1,0 +1,33 @@
+\mode<presentation> {
+
+    % Tema e Cores
+    \usetheme{Frankfurt}
+    \setbeamertemplate{caption}[numbered]
+    
+    \usecolortheme{whale}
+    %\definecolor{midnightblue}{rgb}{0.1, 0.1, 0.44}
+    %\definecolor{blue}{rgb}{0.2, 0.2, 0.6}
+    %\definecolor{blond}{rgb}{0.98, 0.94, 0.75}
+
+    %\setbeamercolor{structure}{fg=blue}
+    %\setbeamercolor{background canvas}{bg=midnightblue}
+    %\setbeamercolor{normal text}{fg=white}
+
+
+    \setbeamertemplate{itemize items}[circle]  % ball, circle
+    %\setbeamertemplate{enumerate items}[circle]
+
+    % Fonte
+    \usefonttheme[onlymath]{serif}  % only math serif font
+}
+
+
+%Labels das caixas
+\patchcmd{\theorem}{Theorem}{Teorema}{}{}
+\patchcmd{\corollary}{Corollary}{Corolário}{}{}
+\patchcmd{\lemma}{Lemma}{Lema}{}{}
+\patchcmd{\proposition}{Proposition}{Proposição}{}{}
+\patchcmd{\axiom}{Axiom}{Axioma}{}{}
+\patchcmd{\example}{Example}{Exemplo}{}{}
+\patchcmd{\definition}{Definition}{Definição}{}{}
+\patchcmd{\remark}{Remark}{Lembrete}{}{}
